@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2025-12-30T00:00:00Z",
+  "league_manager": {
+    "manager_id": "LM01",
+    "display_name": "League Manager",
+    "endpoint": "http://localhost:8000/mcp",
+    "version": "1.0.0",
+    "managed_leagues": ["league_2025_even_odd"],
+    "active": true
+  },
+  "referees": [
+    {
+      "referee_id": "REF01",
+      "display_name": "Referee Alpha",
+      "endpoint": "http://localhost:8120/mcp",
+      "version": "1.0.0",
+      "game_types": ["even_odd"],
+      "max_concurrent_matches": 1,
+      "active": true
+    }
+  ],
+  "players": [
+    {
+      "player_id": "P01",
+      "display_name": "Player One (Random)",
+      "version": "1.0.0",
+      "preferred_leagues": ["league_2025_even_odd"],
+      "game_types": ["even_odd"],
+      "default_endpoint": "http://localhost:8101/mcp",
+      "strategy": "random",
+      "active": true
+    },
+    {
+      "player_id": "P02",
+      "display_name": "Player Two (Smart)",
+      "version": "1.0.0",
+      "preferred_leagues": ["league_2025_even_odd"],
+      "game_types": ["even_odd"],
+      "default_endpoint": "http://localhost:8102/mcp",
+      "strategy": "smart",
+      "active": true
+    },
+    {
+      "player_id": "P03",
+      "display_name": "Player Three (Aggressive)",
+      "version": "1.0.0",
+      "preferred_leagues": ["league_2025_even_odd"],
+      "game_types": ["even_odd"],
+      "default_endpoint": "http://localhost:8103/mcp",
+      "strategy": "aggressive",
+      "active": true
+    },
+    {
+      "player_id": "P04",
+      "display_name": "Player Four (Defensive)",
+      "version": "1.0.0",
+      "preferred_leagues": ["league_2025_even_odd"],
+      "game_types": ["even_odd"],
+      "default_endpoint": "http://localhost:8104/mcp",
+      "strategy": "defensive",
+      "active": true
+    }
+  ]
+}
+

@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2025-12-30T00:00:00Z",
+  "games": [
+    {
+      "game_type": "even_odd",
+      "display_name": "Even or Odd",
+      "min_players": 2,
+      "max_players": 2,
+      "description": "Players simultaneously choose even/odd. Referee draws random number 1-10. If number parity matches player's choice, that player wins. Single round per match."
+    }
+  ]
+}
+

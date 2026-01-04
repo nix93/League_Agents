@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "league_id": "league_2025_even_odd",
+  "display_name": "Even/Odd Championship 2025",
+  "game_type": "even_odd",
+  "status": "registration",
+  "last_updated": "2025-12-30T00:00:00Z",
+  "scoring": {
+    "win_points": 3,
+    "draw_points": 1,
+    "loss_points": 0,
+    "technical_loss_points": -1,
+    "tiebreakers": ["head_to_head", "total_wins"]
+  }
+}
+

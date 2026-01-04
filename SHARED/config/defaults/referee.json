@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2025-12-30T00:00:00Z",
+  "referee_id": "REF_DEFAULT",
+  "display_name": "Default Referee",
+  "endpoint": "http://localhost:8120/mcp",
+  "version": "1.0.0",
+  "game_types": ["even_odd"],
+  "max_concurrent_matches": 1,
+  "active": true
+}
+

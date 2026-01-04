@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2025-12-30T00:00:00Z",
+  "player_id": "P_DEFAULT",
+  "display_name": "Default Player",
+  "version": "1.0.0",
+  "preferred_leagues": [],
+  "game_types": ["even_odd"],
+  "default_endpoint": "http://localhost:8101/mcp",
+  "active": true
+}
+
